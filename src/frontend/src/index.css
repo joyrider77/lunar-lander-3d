@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@400;600;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+    --background: 0.09 0.012 252;
+    --foreground: 0.95 0.01 240;
+    --card: 0.13 0.018 250;
+    --card-foreground: 0.95 0.01 240;
+    --popover: 0.13 0.018 250;
+    --popover-foreground: 0.95 0.01 240;
+    --primary: 0.72 0.12 70;
+    --primary-foreground: 0.12 0.02 250;
+    --secondary: 0.18 0.022 248;
+    --secondary-foreground: 0.95 0.01 240;
+    --muted: 0.18 0.022 248;
+    --muted-foreground: 0.6 0.02 240;
+    --accent: 0.72 0.12 70;
+    --accent-foreground: 0.12 0.02 250;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.98 0.005 0;
+    --border: 0.22 0.03 248;
+    --input: 0.22 0.03 248;
+    --ring: 0.72 0.12 70;
+    --chart-1: 0.72 0.12 70;
+    --chart-2: 0.6 0.15 160;
+    --chart-3: 0.55 0.18 220;
+    --chart-4: 0.7 0.16 90;
+    --chart-5: 0.65 0.2 30;
+    --sidebar: 0.13 0.018 250;
+    --sidebar-foreground: 0.95 0.01 240;
+    --sidebar-primary: 0.72 0.12 70;
+    --sidebar-primary-foreground: 0.12 0.02 250;
+    --sidebar-accent: 0.18 0.022 248;
+    --sidebar-accent-foreground: 0.95 0.01 240;
+    --sidebar-border: 0.22 0.03 248;
+    --sidebar-ring: 0.72 0.12 70;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "General Sans", sans-serif;
+  }
+}
